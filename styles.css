@@ -2334,6 +2334,8 @@ body.dark .bk-symbol-meaning { color: #767a9c; }
   .bk-symbols-grid  { grid-template-columns: repeat(2, 1fr); }
   .bk-section-body  { padding: 1rem; }
   .bk-table th, .bk-table td { padding: 0.45rem 0.6rem; font-size: 0.82rem; }
+  /* Tables can't shrink below their content width — let them scroll sideways instead of being clipped */
+  .bk-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 }
 
 /* ── PDF Download Button ──────────────────────────────────────────── */

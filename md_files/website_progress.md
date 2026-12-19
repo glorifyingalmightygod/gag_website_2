@@ -1,5 +1,5 @@
 # GAG Website — Full Progress Report
-_Last updated: 2026-09-16_
+_Last updated: 2026-12-19_
 
 ---
 
@@ -55,9 +55,9 @@ All 10 doctrines are written and live — medium-depth bullet point format:
 
 ## 🔶 PARTIALLY DONE
 
-### New Testament Survey — 27 Books (Short Placeholders Only)
+### New Testament Survey — 13 of 27 Full Survey Pages
 
-All 27 NT books have **short 2–3 sentence summaries** — NOT full survey pages like the OT books. They show Author, Date, brief description, and Key Themes only.
+**Done (2026-12-19):** Matthew, Ephesians, Philippians, Colossians, 1–2 Thessalonians, 1–2 Timothy, Titus, Philemon, 2 John, 3 John, Jude (`content/nt/*.js`). The other 14 books still have **short 2–3 sentence placeholders** in `content/new-testament.js`. Build plan and tracker: `md_files/nt_book_progress.md`.
 
 | Group | Books | Status |
 |-------|-------|--------|
@@ -98,7 +98,7 @@ All 27 NT books have **short 2–3 sentence summaries** — NOT full survey page
 | Section | Complete | Remaining | % Done |
 |---------|----------|-----------|--------|
 | OT Books (full surveys) | 39 | 0 | 100% |
-| NT Books (full surveys) | 0 | 27 | 0% |
+| NT Books (full surveys) | 13 | 14 | 48% |
 | Bible Doctrines | 10 / 10 | — | 100% |
 | Theology Videos (real links) | 0 | 10 video IDs needed | Layout done |
 | Audio Podcast episodes | 1 | As many as needed | Growing |
