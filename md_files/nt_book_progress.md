@@ -19,7 +19,7 @@ Source text: none provided so far — pages are written from standard scholarshi
 | **4. Paul's major letters** | Romans, 1 Corinthians, 2 Corinthians, Galatians | 6–16 ch | 2 | 2 books per session |
 | ✅ **5. Prison letters** | Ephesians, Philippians, Colossians | 4–6 ch | 1 | Philemon already done in Phase 1 |
 | ✅ **6. Thessalonians + Pastorals** | 1–2 Thessalonians, 1–2 Timothy, Titus | 3–6 ch | 1–2 | Short letters, batch together |
-| **7. General letters** | Hebrews, James, 1 Peter, 2 Peter, 1 John | 3–13 ch | 2 | Hebrews is the biggest (many OT connections) |
+| ✅ **7. General letters** | Hebrews, James, 1 Peter, 2 Peter, 1 John | 3–13 ch | 2 | Hebrews is the biggest (many OT connections) |
 | **8. Prophecy** | Revelation | 22 ch | 1 | Chapter groups by the seven churches / seals / trumpets / bowls / new creation |
 
 **Agent workflow (worked well 2026-12-19):** 1 background agent per 2 books, each told to read `content/nt/philemon.js` as template and write only its own files; I wire index.html + new-testament.js myself. Then: static checks script, grep superlatives / leaked brief wording ("it is wise to say…" slipped into 1 Thess once), overflow sweep, 1 screenshot.
@@ -41,7 +41,7 @@ Book-specific extra sections are welcome where they help (e.g. Matthew's "Five G
 
 ---
 
-## ✅ Progress — 13 of 27
+## ✅ Progress — 18 of 27
 
 | # | Book | File | Status |
 |---|------|------|--------|
@@ -63,11 +63,11 @@ Book-specific extra sections are welcome where they help (e.g. Matthew's "Five G
 | 16 | 2 Timothy | `content/nt/2timothy.js` | ✅ Done (2026-12-19) |
 | 17 | Titus | `content/nt/titus.js` | ✅ Done (2026-12-19) |
 | 18 | Philemon | `content/nt/philemon.js` | ✅ Done (2026-12-19) |
-| 19 | Hebrews | — | ⏳ |
-| 20 | James | — | ⏳ |
-| 21 | 1 Peter | — | ⏳ |
-| 22 | 2 Peter | — | ⏳ |
-| 23 | 1 John | — | ⏳ |
+| 19 | Hebrews | `content/nt/hebrews.js` | ✅ Done (2026-12-19) |
+| 20 | James | `content/nt/james.js` | ✅ Done (2026-12-19) |
+| 21 | 1 Peter | `content/nt/1peter.js` | ✅ Done (2026-12-19) |
+| 22 | 2 Peter | `content/nt/2peter.js` | ✅ Done (2026-12-19) |
+| 23 | 1 John | `content/nt/1john.js` | ✅ Done (2026-12-19) |
 | 24 | 2 John | `content/nt/2john.js` | ✅ Done (2026-12-19) |
 | 25 | 3 John | `content/nt/3john.js` | ✅ Done (2026-12-19) |
 | 26 | Jude | `content/nt/jude.js` | ✅ Done (2026-12-19) |

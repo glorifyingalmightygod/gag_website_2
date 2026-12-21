@@ -29,11 +29,11 @@ Object.assign(CONTENT, {
   // philemon → full survey page in content/nt/philemon.js
 
   // ── General Epistles ─────────────────────────────────────────────────────────
-  hebrews: { title: "Hebrews", body: `<p><strong>Author:</strong> Unknown (possibly Paul, Apollos, or Barnabas) | <strong>Date:</strong> ~60–70 AD</p><p>Hebrews demonstrates the superiority of Christ over the Old Covenant — over angels, Moses, Aaron, and the Levitical priesthood — calling Jewish believers to persevere in faith.</p><p><em>Key Themes:</em> Christ's supremacy, the new covenant, faith (chapter 11), perseverance.</p>` },
-  james:   { title: "James",   body: `<p><strong>Author:</strong> James (brother of Jesus) | <strong>Date:</strong> ~44–49 AD</p><p>James is the practical letter of the NT, insisting that genuine faith produces works. It addresses trials, the tongue, worldliness, prayer, and care for the poor.</p><p><em>Key Themes:</em> Faith and works, wisdom, the tongue, prayer, caring for the poor.</p>` },
-  "1peter":{ title: "1 Peter", body: `<p><strong>Author:</strong> Peter | <strong>Date:</strong> ~62–64 AD</p><p>Written to suffering Christians, Peter encourages holy living, submission to authority, and joyful endurance in trials — looking to Christ as the ultimate example of suffering and glory.</p><p><em>Key Themes:</em> Suffering and hope, holiness, submission, Christ's example, living as strangers.</p>` },
-  "2peter":{ title: "2 Peter", body: `<p><strong>Author:</strong> Peter | <strong>Date:</strong> ~64–68 AD</p><p>Peter warns against false teachers and calls believers to grow in grace and knowledge, defending the truth of Christ's Second Coming.</p><p><em>Key Themes:</em> False teaching, spiritual growth, the return of Christ, Scripture's reliability.</p>` },
-  "1john": { title: "1 John",  body: `<p><strong>Author:</strong> John | <strong>Date:</strong> ~85–95 AD</p><p>John writes to assure believers of salvation and combat Gnostic errors. Assurance is grounded in doctrinal belief, moral conduct, and love for fellow believers.</p><p><em>Key Themes:</em> Assurance, love, light vs. darkness, truth vs. false teaching.</p>` },
+  // hebrews → full survey page in content/nt/hebrews.js
+  // james → full survey page in content/nt/james.js
+  // 1peter → full survey page in content/nt/1peter.js
+  // 2peter → full survey page in content/nt/2peter.js
+  // 1john → full survey page in content/nt/1john.js
   // 2john → full survey page in content/nt/2john.js
   // 3john → full survey page in content/nt/3john.js
   // jude → full survey page in content/nt/jude.js

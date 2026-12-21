@@ -55,9 +55,9 @@ All 10 doctrines are written and live — medium-depth bullet point format:
 
 ## 🔶 PARTIALLY DONE
 
-### New Testament Survey — 13 of 27 Full Survey Pages
+### New Testament Survey — 18 of 27 Full Survey Pages
 
-**Done (2026-12-19):** Matthew, Ephesians, Philippians, Colossians, 1–2 Thessalonians, 1–2 Timothy, Titus, Philemon, 2 John, 3 John, Jude (`content/nt/*.js`). The other 14 books still have **short 2–3 sentence placeholders** in `content/new-testament.js`. Build plan and tracker: `md_files/nt_book_progress.md`.
+**Done (2026-12-19):** Matthew, Ephesians, Philippians, Colossians, 1–2 Thessalonians, 1–2 Timothy, Titus, Philemon, Hebrews, James, 1–2 Peter, 1–3 John, Jude (`content/nt/*.js`). The other 9 books still have **short 2–3 sentence placeholders** in `content/new-testament.js`. Build plan and tracker: `md_files/nt_book_progress.md`.
 
 | Group | Books | Status |
 |-------|-------|--------|
@@ -98,7 +98,7 @@ All 10 doctrines are written and live — medium-depth bullet point format:
 | Section | Complete | Remaining | % Done |
 |---------|----------|-----------|--------|
 | OT Books (full surveys) | 39 | 0 | 100% |
-| NT Books (full surveys) | 13 | 14 | 48% |
+| NT Books (full surveys) | 18 | 9 | 67% |
 | Bible Doctrines | 10 / 10 | — | 100% |
 | Theology Videos (real links) | 0 | 10 video IDs needed | Layout done |
 | Audio Podcast episodes | 1 | As many as needed | Growing |
