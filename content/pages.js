@@ -8,8 +8,190 @@ Object.assign(CONTENT, {
   'bible-maps': {
     title: 'Bible Maps',
     body: `
-      <p>Bible maps and geographical resources will be added here soon — helping you trace the journeys of the patriarchs, prophets, and apostles across the biblical world.</p>
-      <blockquote>"Arise, walk through the land in the length of it and in the breadth of it; for I will give it to you." — Genesis 13:17</blockquote>`
+      <p>Follow the story of the Bible across the land where it happened. Select any map to open it full size, then zoom in to read the place names.</p>
+      <blockquote>"Arise, walk through the land in the length of it and in the breadth of it; for I will give it to you." — Genesis 13:17</blockquote>
+
+      <h3 class="map-group-title">Old Testament to the Maccabees</h3>
+      <div class="map-grid">
+        <article class="map-card">
+          <a class="map-thumb" href="images/maps/canaan.jpg" target="_blank" rel="noopener" aria-label="Open full-size map: Canaan Before Israel">
+            <img src="images/maps/canaan-small.jpg" width="560" height="951" loading="lazy" alt="Map: Canaan Before Israel, c. 1500–1250 BC" />
+            <span class="map-open">Open full map</span>
+          </a>
+          <div class="map-info">
+            <h4>Canaan Before Israel</h4>
+            <p class="map-date">c. 1500–1250 BC</p>
+            <p>The land and its peoples before Israel settled there, including the towns and regions named in the accounts of the patriarchs and the conquest.</p>
+            <div class="map-books"><span>Read:</span><button type="button" onclick="loadContent('genesis','','','Genesis')">Genesis</button><button type="button" onclick="loadContent('joshua','','','Joshua')">Joshua</button></div>
+            <a class="map-source" href="https://commons.wikimedia.org/wiki/File:John_Bartholomew_%26_Co.,_Palestine_Before_the_coming_of_Israel_1500_-_1250_B.C_(FL36567138_3907206).jpg" target="_blank" rel="noopener">Image source</a>
+          </div>
+        </article>
+        <article class="map-card">
+          <a class="map-thumb" href="images/maps/judges.jpg" target="_blank" rel="noopener" aria-label="Open full-size map: Israel’s Settlement and the Judges">
+            <img src="images/maps/judges-small.jpg" width="560" height="892" loading="lazy" alt="Map: Israel’s Settlement and the Judges, Before 1050 BC" />
+            <span class="map-open">Open full map</span>
+          </a>
+          <div class="map-info">
+            <h4>Israel’s Settlement and the Judges</h4>
+            <p class="map-date">Before 1050 BC</p>
+            <p>Where the tribes of Israel settled among the surrounding nations. The Israelite tribes are shaded red.</p>
+            <div class="map-books"><span>Read:</span><button type="button" onclick="loadContent('joshua','','','Joshua')">Joshua</button><button type="button" onclick="loadContent('judges','','','Judges')">Judges</button><button type="button" onclick="loadContent('ruth','','','Ruth')">Ruth</button></div>
+            <a class="map-source" href="https://commons.wikimedia.org/wiki/File:John_Bartholomew_%26_Co.,_Palestine_Period_of_Israel%27s_settlement_and_of_the_Judges_Before_1050_B.C_(FL36567127_3907207).jpg" target="_blank" rel="noopener">Image source</a>
+          </div>
+        </article>
+        <article class="map-card">
+          <a class="map-thumb" href="images/maps/saul.jpg" target="_blank" rel="noopener" aria-label="Open full-size map: The Kingdom of Saul">
+            <img src="images/maps/saul-small.jpg" width="560" height="944" loading="lazy" alt="Map: The Kingdom of Saul, c. 1020 BC" />
+            <span class="map-open">Open full map</span>
+          </a>
+          <div class="map-info">
+            <h4>The Kingdom of Saul</h4>
+            <p class="map-date">c. 1020 BC</p>
+            <p>Israel under its first king, with the Philistines along the coast and Ammon to the east.</p>
+            <div class="map-books"><span>Read:</span><button type="button" onclick="loadContent('1samuel','','','1 Samuel')">1 Samuel</button></div>
+            <a class="map-source" href="https://commons.wikimedia.org/wiki/File:John_Bartholomew_%26_Co.,_Palestine_in_the_time_of_Saul_About_1020_B.C_(FL36567147_3907208).jpg" target="_blank" rel="noopener">Image source</a>
+          </div>
+        </article>
+        <article class="map-card">
+          <a class="map-thumb" href="images/maps/david-solomon.jpg" target="_blank" rel="noopener" aria-label="Open full-size map: The Kingdom of David and Solomon">
+            <img src="images/maps/david-solomon-small.jpg" width="560" height="898" loading="lazy" alt="Map: The Kingdom of David and Solomon, c. 1015–930 BC" />
+            <span class="map-open">Open full map</span>
+          </a>
+          <div class="map-info">
+            <h4>The Kingdom of David and Solomon</h4>
+            <p class="map-date">c. 1015–930 BC</p>
+            <p>The united kingdom at its height. The key marks the provinces that paid tribute and those that Solomon later lost.</p>
+            <div class="map-books"><span>Read:</span><button type="button" onclick="loadContent('2samuel','','','2 Samuel')">2 Samuel</button><button type="button" onclick="loadContent('1kings','','','1 Kings')">1 Kings</button></div>
+            <a class="map-source" href="https://commons.wikimedia.org/wiki/File:John_Bartholomew_%26_Co.,_Palestine_under_David_and_Solomon_about_1015_-_930_B.C_(FL36567164_3907210).jpg" target="_blank" rel="noopener">Image source</a>
+          </div>
+        </article>
+        <article class="map-card">
+          <a class="map-thumb" href="images/maps/elijah-elisha.jpg" target="_blank" rel="noopener" aria-label="Open full-size map: The Days of Elijah and Elisha">
+            <img src="images/maps/elijah-elisha-small.jpg" width="560" height="895" loading="lazy" alt="Map: The Days of Elijah and Elisha, c. 860–800 BC" />
+            <span class="map-open">Open full map</span>
+          </a>
+          <div class="map-info">
+            <h4>The Days of Elijah and Elisha</h4>
+            <p class="map-date">c. 860–800 BC</p>
+            <p>The land after the kingdom divided into Israel in the north and Judah in the south.</p>
+            <div class="map-books"><span>Read:</span><button type="button" onclick="loadContent('1kings','','','1 Kings')">1 Kings</button><button type="button" onclick="loadContent('2kings','','','2 Kings')">2 Kings</button></div>
+            <a class="map-source" href="https://commons.wikimedia.org/wiki/File:John_Bartholomew_%26_Co.,_Palestine_the_times_of_Elijah_and_Elisha_about_860_-_800_B.C_(FL36567178_3907300).jpg" target="_blank" rel="noopener">Image source</a>
+          </div>
+        </article>
+        <article class="map-card">
+          <a class="map-thumb" href="images/maps/exile.jpg" target="_blank" rel="noopener" aria-label="Open full-size map: From Assyria to the Exile of Judah">
+            <img src="images/maps/exile-small.jpg" width="560" height="892" loading="lazy" alt="Map: From Assyria to the Exile of Judah, 720–586 BC" />
+            <span class="map-open">Open full map</span>
+          </a>
+          <div class="map-info">
+            <h4>From Assyria to the Exile of Judah</h4>
+            <p class="map-date">720–586 BC</p>
+            <p>Judah and its neighbours after the northern kingdom fell, up to the destruction of Jerusalem by Babylon.</p>
+            <div class="map-books"><span>Read:</span><button type="button" onclick="loadContent('2kings','','','2 Kings')">2 Kings</button><button type="button" onclick="loadContent('jeremiah','','','Jeremiah')">Jeremiah</button><button type="button" onclick="loadContent('lamentations','','','Lamentations')">Lamentations</button></div>
+            <a class="map-source" href="https://commons.wikimedia.org/wiki/File:John_Bartholomew_%26_Co.,_Palesine_from_720_B.C._To_the_exile_of_Judah_586_ff_(FL36567167_3907302).jpg" target="_blank" rel="noopener">Image source</a>
+          </div>
+        </article>
+        <article class="map-card">
+          <a class="map-thumb" href="images/maps/persians.jpg" target="_blank" rel="noopener" aria-label="Open full-size map: The Return Under the Persians">
+            <img src="images/maps/persians-small.jpg" width="560" height="893" loading="lazy" alt="Map: The Return Under the Persians, 538–332 BC" />
+            <span class="map-open">Open full map</span>
+          </a>
+          <div class="map-info">
+            <h4>The Return Under the Persians</h4>
+            <p class="map-date">538–332 BC</p>
+            <p>The small province of Judah after the exile, when the temple and the walls of Jerusalem were rebuilt.</p>
+            <div class="map-books"><span>Read:</span><button type="button" onclick="loadContent('ezra','','','Ezra')">Ezra</button><button type="button" onclick="loadContent('nehemiah','','','Nehemiah')">Nehemiah</button><button type="button" onclick="loadContent('haggai','','','Haggai')">Haggai</button></div>
+            <a class="map-source" href="https://commons.wikimedia.org/wiki/File:John_Bartholomew_%26_Co.,_Palestine_under_the_Persians_538_-_586_B.C_(FL36567170_3907304).jpg" target="_blank" rel="noopener">Image source</a>
+          </div>
+        </article>
+        <article class="map-card">
+          <a class="map-thumb" href="images/maps/maccabees.jpg" target="_blank" rel="noopener" aria-label="Open full-size map: The Time of the Maccabees">
+            <img src="images/maps/maccabees-small.jpg" width="560" height="913" loading="lazy" alt="Map: The Time of the Maccabees, 168–135 BC" />
+            <span class="map-open">Open full map</span>
+          </a>
+          <div class="map-info">
+            <h4>The Time of the Maccabees</h4>
+            <p class="map-date">168–135 BC</p>
+            <p>Judea, Samaria and Galilee during the Jewish struggle for freedom, in the years between Malachi and Matthew.</p>
+            <div class="map-books"><span>Read:</span><button type="button" onclick="loadContent('daniel','','','Daniel')">Daniel</button><button type="button" onclick="loadContent('malachi','','','Malachi')">Malachi</button></div>
+            <a class="map-source" href="https://commons.wikimedia.org/wiki/File:John_Bartholomew_%26_Co.,_Palestine_time_of_the_Maccabees_168_-_135_B.C_(FL36567176_3907312).jpg" target="_blank" rel="noopener">Image source</a>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="map-group-title">New Testament and Jerusalem</h3>
+      <div class="map-grid">
+        <article class="map-card">
+          <a class="map-thumb" href="images/maps/herod.jpg" target="_blank" rel="noopener" aria-label="Open full-size map: The Kingdom of Herod the Great">
+            <img src="images/maps/herod-small.jpg" width="560" height="898" loading="lazy" alt="Map: The Kingdom of Herod the Great, 31–4 BC" />
+            <span class="map-open">Open full map</span>
+          </a>
+          <div class="map-info">
+            <h4>The Kingdom of Herod the Great</h4>
+            <p class="map-date">31–4 BC</p>
+            <p>The land ruled by Herod when Jesus was born in Bethlehem.</p>
+            <div class="map-books"><span>Read:</span><button type="button" onclick="loadContent('matthew','','','Matthew')">Matthew</button><button type="button" onclick="loadContent('luke','','','Luke')">Luke</button></div>
+            <a class="map-source" href="https://commons.wikimedia.org/wiki/File:John_Bartholomew_%26_Co.,_Palestine_under_Herode_the_great_31_-_4_B.C_(FL36567229_3907383).jpg" target="_blank" rel="noopener">Image source</a>
+          </div>
+        </article>
+        <article class="map-card">
+          <a class="map-thumb" href="images/maps/christ.jpg" target="_blank" rel="noopener" aria-label="Open full-size map: The Land in the Time of Christ">
+            <img src="images/maps/christ-small.jpg" width="560" height="926" loading="lazy" alt="Map: The Land in the Time of Christ, 4 BC – AD 37" />
+            <span class="map-open">Open full map</span>
+          </a>
+          <div class="map-info">
+            <h4>The Land in the Time of Christ</h4>
+            <p class="map-date">4 BC – AD 37</p>
+            <p>How the land was divided during the life and ministry of Jesus: the Roman governors, Herod Antipas, Philip and the Decapolis.</p>
+            <div class="map-books"><span>Read:</span><button type="button" onclick="loadContent('matthew','','','Matthew')">Matthew</button><button type="button" onclick="loadContent('mark','','','Mark')">Mark</button><button type="button" onclick="loadContent('luke','','','Luke')">Luke</button><button type="button" onclick="loadContent('john','','','John')">John</button></div>
+            <a class="map-source" href="https://commons.wikimedia.org/wiki/File:John_Bartholomew_%26_Co.,_Palestine_under_Herod%27s_will_and_in_the_time_of_Christ_4_B.C._-_37_A.D_(FL36567228_3907389).jpg" target="_blank" rel="noopener">Image source</a>
+          </div>
+        </article>
+        <article class="map-card map-wide">
+          <a class="map-thumb" href="images/maps/paul.jpg" target="_blank" rel="noopener" aria-label="Open full-size map: The Travels of Paul">
+            <img src="images/maps/paul-small.jpg" width="560" height="349" loading="lazy" alt="Map: The Travels of Paul, 1st century AD" />
+            <span class="map-open">Open full map</span>
+          </a>
+          <div class="map-info">
+            <h4>The Travels of Paul</h4>
+            <p class="map-date">1st century AD</p>
+            <p>Paul’s three missionary journeys and his voyage to Rome. The map calls the voyage the “4th Journey”.</p>
+            <div class="map-books"><span>Read:</span><button type="button" onclick="loadContent('acts','','','Acts')">Acts</button><button type="button" onclick="loadContent('galatians','','','Galatians')">Galatians</button><button type="button" onclick="loadContent('philippians','','','Philippians')">Philippians</button></div>
+            <a class="map-source" href="https://commons.wikimedia.org/wiki/File:St._Paul%27s_Travels_(Smith,_1915).jpg" target="_blank" rel="noopener">Image source</a>
+          </div>
+        </article>
+        <article class="map-card map-wide">
+          <a class="map-thumb" href="images/maps/seven-churches.jpg" target="_blank" rel="noopener" aria-label="Open full-size map: The Seven Churches of Asia">
+            <img src="images/maps/seven-churches-small.jpg" width="560" height="349" loading="lazy" alt="Map: The Seven Churches of Asia, Revelation 2–3" />
+            <span class="map-open">Open full map</span>
+          </a>
+          <div class="map-info">
+            <h4>The Seven Churches of Asia</h4>
+            <p class="map-date">Revelation 2–3</p>
+            <p>Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia and Laodicea, each underlined in red. The island of Patmos is off the coast.</p>
+            <div class="map-books"><span>Read:</span><button type="button" onclick="loadContent('revelation','','','Revelation')">Revelation</button></div>
+            <a class="map-source" href="https://commons.wikimedia.org/wiki/File:Asia_Minor_showing_positions_of_the_Seven_Churches_(Smith,_1915).jpg" target="_blank" rel="noopener">Image source</a>
+          </div>
+        </article>
+        <article class="map-card map-wide">
+          <a class="map-thumb" href="images/maps/jerusalem.jpg" target="_blank" rel="noopener" aria-label="Open full-size map: Jerusalem at Different Periods">
+            <img src="images/maps/jerusalem-small.jpg" width="560" height="463" loading="lazy" alt="Map: Jerusalem at Different Periods, From David to New Testament times" />
+            <span class="map-open">Open full map</span>
+          </a>
+          <div class="map-info">
+            <h4>Jerusalem at Different Periods</h4>
+            <p class="map-date">From David to New Testament times</p>
+            <p>Six plans showing how the city and its walls grew, from David’s city to the time of Herod and the northern walls.</p>
+            <div class="map-books"><span>Read:</span><button type="button" onclick="loadContent('2samuel','','','2 Samuel')">2 Samuel</button><button type="button" onclick="loadContent('nehemiah','','','Nehemiah')">Nehemiah</button><button type="button" onclick="loadContent('luke','','','Luke')">Luke</button></div>
+            <a class="map-source" href="https://commons.wikimedia.org/wiki/File:John_Bartholomew_%26_Co.,_Jerusalem_at_different_periods_(FL46962213_3908149).jpg" target="_blank" rel="noopener">Image source</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="map-note">
+        <p><strong>About these maps:</strong> They come from the <em>Atlas of the Historical Geography of the Holy Land</em> (1915), edited by George Adam Smith and drawn by John George Bartholomew. They are in the public domain, with scans from Wikimedia Commons.</p>
+        <p>Because the atlas is over a century old, some dates, borders and place locations may differ from more recent studies. Treat them as a helpful guide, not an exact record.</p>
+      </div>`
   },
 
   // BIBLE HISTORICAL PHOTOS

@@ -74,7 +74,7 @@ All 27 books have full survey pages in `content/nt/*.js` (completed 2026-12-21).
 ### Bible Maps
 
 - **Status:** Placeholder only — shows a quote and one sentence
-- **Pending:** Add actual Bible maps (images or embedded map resources)
+- **Done 2026-12-21:** 13 public domain maps (Smith/Bartholomew atlas, 1915, via Wikimedia Commons) in `images/maps/`. **Still wanted:** Abraham's journey and Exodus route maps
 
 ### Bible Historical Photos
 
@@ -94,7 +94,7 @@ All 27 books have full survey pages in `content/nt/*.js` (completed 2026-12-21).
 | Audio Podcast episodes | 1 | As many as needed | Growing |
 | Video Podcast | Working | Add videos via Admin | Working |
 | Special Pages | 4 / 4 | — | 100% |
-| Bible Maps | 0 | Needs content | 0% |
+| Bible Maps | 13 | Done (Abraham and Exodus maps still wanted) | 100% |
 | Bible Historical Photos | 0 | Needs content | 0% |
 
 ---
@@ -104,7 +104,7 @@ All 27 books have full survey pages in `content/nt/*.js` (completed 2026-12-21).
 1. **Review the NT survey pages** → check Bible quotations against a printed ESV
 2. **Update Theology Videos** → replace the placeholder YouTube link with the real video ID for each of the 10 doctrine videos
 3. **Add more Audio Podcast episodes** → drop `.wav`/`.mp3` files in `audio/` folder, add episode cards in `content/pages.js`
-4. **Bible Maps** → add map images or embed resources
+4. **Bible Maps** → add Abraham and Exodus route maps
 5. **Bible Historical Photos** → add archaeological images
 
 ---
