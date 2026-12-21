@@ -18,7 +18,7 @@ Object.assign(CONTENT, {
 <!-- INTRODUCTION + HISTORICAL FLOW -->
 <div class="bk-section">
   <div class="bk-section-header"><h3>Introduction</h3></div>
-  <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: start;">
+  <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 2rem; align-items: start;">
     <div>
       <p>The Book of Job is one of the wisdom books of the Old Testament and is considered one of the oldest and most profound works in world literature. It addresses the universal human question of suffering and God's sovereignty with unmatched depth and honesty.</p>
       <p><strong>Historical Setting:</strong> The events of Job almost certainly occurred during the <strong>Patriarchal Age (c. 2100–1800 BC)</strong> — before the Exodus, before Israel became a nation, and before the giving of the Mosaic Law. Several internal clues confirm this early setting:</p>
@@ -32,8 +32,8 @@ Object.assign(CONTENT, {
       <p><strong>Land of Uz:</strong> The region is likely southeast of Canaan, possibly in Edom or northern Arabia — outside the land of Israel, reinforcing the universal reach of the book's message about suffering.</p>
       <p>The book's <em>writing</em> may have occurred later (1500–1000 BC), possibly during Moses' time in Midian or during the Solomonic wisdom era, but the <em>events</em> themselves are patriarchal. The author — whether Moses, Elihu, Solomon, or an anonymous scribe — preserved an ancient account with remarkable literary skill, combining narrative prose with some of Scripture's most powerful Hebrew poetry.</p>
     </div>
-    <div style="background: linear-gradient(135deg, #f0f8ff, #e8f4ff); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
-      <h4 style="color: var(--azure); font-family: var(--font-heading); font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: 0.03em; border-bottom: 2px solid var(--azure); padding-bottom: 0.5rem;">📅 Historical Timeline — Job in Context</h4>
+    <div style="background: var(--cream-bg); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
+      <h4 style="color: var(--indigo); font-family: 'Merriweather', serif; font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: 0.03em; border-bottom: 2px solid var(--indigo); padding-bottom: 0.5rem;">📅 Historical Timeline — Job in Context</h4>
       <ul class="book-timeline" style="margin: 0;">
         <li><strong>~2166 BC</strong> — Abraham born; patriarchal era begins <em>(Gen 11–12)</em></li>
         <li><strong>~2100–1900 BC</strong> — <strong>Probable period of Job's life</strong> — contemporary with Abraham–Isaac era</li>

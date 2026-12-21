@@ -18,7 +18,7 @@ Object.assign(CONTENT, {
 <!-- INTRODUCTION + CHRONOLOGICAL FLOW -->
 <div class="bk-section">
   <div class="bk-section-header"><h3>Introduction</h3></div>
-  <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: start;">
+  <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 2rem; align-items: start;">
     <div>
       <p>The Book of Esther is one of the historical books of the Old Testament, belonging to the post-exilic period. It tells the dramatic story of how God preserved the Jewish people from annihilation while they were living scattered throughout the Persian Empire after the Babylonian captivity.</p>
       <p>Esther is unique among biblical books: <strong>God's name is never directly mentioned</strong>, yet His providence governs every event — from a sleepless king to the precise timing of a banquet. It is one of the five Jewish festival scrolls (Megilloth), read publicly during the annual Feast of Purim.</p>
@@ -32,8 +32,8 @@ Object.assign(CONTENT, {
       <p>The book's author is unknown but was clearly a Jew with detailed knowledge of Persian court customs and palace life in Susa. Esther's Hebrew name was <em>Hadassah</em> ("myrtle"); her Persian name <em>Esther</em> means "star." Mordecai may have written an early account that was compiled into the final form we have today.</p>
       <p><strong>Main focus:</strong> God's providential protection, the deliverance of the Jews, courage and faithfulness, and divine sovereignty working behind the scenes through ordinary people and ordinary events.</p>
     </div>
-    <div style="background: linear-gradient(135deg, #f0f8ff, #e8f4ff); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
-      <h4 style="color: var(--azure); font-family: var(--font-heading); font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: 0.03em; border-bottom: 2px solid var(--azure); padding-bottom: 0.5rem;">📅 Chronological Historical Flow</h4>
+    <div style="background: var(--cream-bg); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
+      <h4 style="color: var(--indigo); font-family: 'Merriweather', serif; font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: 0.03em; border-bottom: 2px solid var(--indigo); padding-bottom: 0.5rem;">📅 Chronological Historical Flow</h4>
       <ul class="book-timeline" style="margin: 0;">
         <li><strong>586 BC</strong> — Jerusalem destroyed; Jews exiled to Babylon <em>(2 Kgs 25)</em></li>
         <li><strong>539 BC</strong> — Cyrus conquers Babylon; Persian Empire rises</li>

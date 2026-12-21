@@ -8,7 +8,7 @@ Object.assign(CONTENT, {
 <!-- INTRO TWO-COLUMN -->
 <div class="bk-section">
   <div class="bk-section-header"><h3>📖 Introduction</h3></div>
-  <div class="bk-section-body" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;align-items:start;">
+  <div class="bk-section-body" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:2rem;align-items:start;">
 
     <!-- LEFT: Quick Facts + Intro -->
     <div>
@@ -27,8 +27,8 @@ Object.assign(CONTENT, {
     </div>
 
     <!-- RIGHT: Historical Timeline Panel -->
-    <div style="background:var(--cloud);border-radius:10px;padding:1.5rem;border-left:4px solid var(--azure);">
-      <strong style="display:block;margin-bottom:0.75rem;color:var(--azure);font-family:'Merriweather',serif;">Historical Timeline</strong>
+    <div style="background:var(--cream-bg);border-radius:10px;padding:1.5rem;border-left:4px solid var(--indigo);">
+      <strong style="display:block;margin-bottom:0.75rem;color:var(--indigo);font-family:'Merriweather',serif;">Historical Timeline</strong>
       <ul class="book-timeline">
         <li><strong>931 BC</strong> — Kingdom divides into Israel (North) and Judah (South)</li>
         <li><strong>c. 760–750 BC</strong> — Ministries of Amos and Hosea begin warning Israel</li>

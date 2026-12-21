@@ -18,7 +18,7 @@ Object.assign(CONTENT, {
 <!-- INTRODUCTION + CHRONOLOGICAL FLOW -->
 <div class="bk-section">
   <div class="bk-section-header"><h3>Introduction</h3></div>
-  <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: start;">
+  <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 2rem; align-items: start;">
     <div>
       <p>The Book of Nehemiah is the sixteenth book of the Bible and one of the post-exilic historical books. It directly continues the restoration story of Ezra, recording the rebuilding of Jerusalem's walls after the Babylonian captivity.</p>
       <p>While <strong>Ezra</strong> focused on rebuilding the Temple, restoring worship, and teaching God's Law, <strong>Nehemiah</strong> focused on rebuilding Jerusalem's walls, restoring national security, organizing the people, and renewing covenant obedience. Together they form one complete account of Israel's restoration.</p>
@@ -34,8 +34,8 @@ Object.assign(CONTENT, {
       <p>Nehemiah was not a priest like Ezra. He was a <strong>cupbearer to the Persian king</strong> — a trusted government official. Yet God used him as a courageous leader, a man of prayer, a strategic reformer, and a visionary builder. His name means <em>"The LORD Comforts."</em></p>
       <p>First-person narration, personal prayers, and detailed administrative records provide internal evidence for Nehemiah's authorship. Jewish tradition supports this, and many scholars believe Ezra-Nehemiah originally formed a single book.</p>
     </div>
-    <div style="background: linear-gradient(135deg, #f0f8ff, #e8f4ff); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
-      <h4 style="color: var(--azure); font-family: var(--font-heading); font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: 0.03em; border-bottom: 2px solid var(--azure); padding-bottom: 0.5rem;">📅 Chronological Historical Flow</h4>
+    <div style="background: var(--cream-bg); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
+      <h4 style="color: var(--indigo); font-family: 'Merriweather', serif; font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: 0.03em; border-bottom: 2px solid var(--indigo); padding-bottom: 0.5rem;">📅 Chronological Historical Flow</h4>
       <ul class="book-timeline" style="margin: 0;">
         <li><strong>586 BC</strong> — Jerusalem destroyed; Temple burned; exile begins <em>(2 Kgs 25)</em></li>
         <li><strong>539 BC</strong> — Cyrus conquers Babylon; Persian Empire rises</li>

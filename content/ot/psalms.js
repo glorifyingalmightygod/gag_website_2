@@ -18,7 +18,7 @@ Object.assign(CONTENT, {
 <!-- INTRODUCTION + HISTORICAL FLOW -->
 <div class="bk-section">
   <div class="bk-section-header"><h3>Introduction</h3></div>
-  <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: start;">
+  <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 2rem; align-items: start;">
     <div>
       <p>The Book of Psalms is the largest book in the Bible — 150 inspired compositions spanning nearly a thousand years of Israel's worship history. It served as the hymnbook of the Temple, the prayer book of the synagogue, and the devotional heart of God's people across every generation.</p>
       <p>Psalms contains every category of human emotion brought before God: <strong>praise, lament, repentance, thanksgiving, confusion, fear, joy, anger, hope, and despair</strong>. Nothing is hidden from God in the Psalms — it is the most emotionally honest book in Scripture, and that honesty is Spirit-inspired.</p>
@@ -33,8 +33,8 @@ Object.assign(CONTENT, {
       <p><strong>Hebrew Poetry:</strong> The psalms are composed in Hebrew parallelism — the second line either echoes, contrasts, or advances the first. This structure transfers across languages, which is why the psalms remain powerful in every tongue.</p>
       <p><strong>Musical Instructions:</strong> Many psalm titles contain musical directions: <em>Selah</em> (pause or interlude), <em>Michtam</em> (golden poem), <em>Maskil</em> (contemplative or instructive), <em>Mizmor</em> (song with instruments), and instrument/tune designations like "The Doe of the Morning" (Psalm 22) or "Do Not Destroy" (Psalms 57–59).</p>
     </div>
-    <div style="background: linear-gradient(135deg, #f0f8ff, #e8f4ff); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
-      <h4 style="color: var(--azure); font-family: var(--font-heading); font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: 0.03em; border-bottom: 2px solid var(--azure); padding-bottom: 0.5rem;">📅 Timeline of Composition</h4>
+    <div style="background: var(--cream-bg); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
+      <h4 style="color: var(--indigo); font-family: 'Merriweather', serif; font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: 0.03em; border-bottom: 2px solid var(--indigo); padding-bottom: 0.5rem;">📅 Timeline of Composition</h4>
       <ul class="book-timeline" style="margin: 0;">
         <li><strong>~1400 BC</strong> — <strong>Moses</strong> writes Psalm 90 — oldest psalm; meditates on human frailty and God's eternity in the wilderness</li>
         <li><strong>~1050 BC</strong> — David as shepherd boy in Bethlehem; early psalms of trust begin to form (Ps 23, 8)</li>

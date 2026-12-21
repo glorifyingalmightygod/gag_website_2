@@ -8,7 +8,7 @@ Object.assign(CONTENT, {
 <!-- ── INTRODUCTION ── -->
 <div class="bk-section">
   <div class="bk-section-header"><h3>📖 Introduction</h3></div>
-  <div class="bk-section-body" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;align-items:start;">
+  <div class="bk-section-body" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:2rem;align-items:start;">
     <div>
       <div class="book-meta-bar">
         <div class="bm-item"><span class="bm-label">Author</span><span class="bm-value">Traditionally Jeremiah (son of Hilkiah)</span></div>
@@ -20,8 +20,8 @@ Object.assign(CONTENT, {
       <p>Though filled with sorrow, Lamentations is ultimately a book of <strong>hope</strong> — teaching that God's mercy remains available even after judgment, and that repentance opens the door to restoration. At its center is the assurance that God's compassion and faithfulness never fail.</p>
       <p>In the Hebrew Bible it is titled <strong>ʾÊkhāh ("How!")</strong> — the opening word of grief and astonishment. In Greek it is called <em>Thrēnoi</em> ("Songs of Mourning").</p>
     </div>
-    <div style="background:var(--cloud);border-radius:10px;padding:1.5rem;border-left:4px solid var(--azure);">
-      <strong style="display:block;margin-bottom:0.75rem;color:var(--azure);font-family:'Merriweather',serif;">Historical Timeline</strong>
+    <div style="background:var(--cream-bg);border-radius:10px;padding:1.5rem;border-left:4px solid var(--indigo);">
+      <strong style="display:block;margin-bottom:0.75rem;color:var(--indigo);font-family:'Merriweather',serif;">Historical Timeline</strong>
       <ul class="book-timeline">
         <li><strong>627 BC</strong> — Jeremiah begins his prophetic ministry under King Josiah</li>
         <li><strong>609 BC</strong> — King Josiah dies at Megiddo; national reforms end</li>

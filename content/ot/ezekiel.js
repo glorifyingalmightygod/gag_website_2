@@ -8,7 +8,7 @@ Object.assign(CONTENT, {
 <!-- ── INTRODUCTION ── -->
 <div class="bk-section">
   <div class="bk-section-header"><h3>📖 Introduction</h3></div>
-  <div class="bk-section-body" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;align-items:start;">
+  <div class="bk-section-body" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:2rem;align-items:start;">
     <div>
       <div class="book-meta-bar">
         <div class="bm-item"><span class="bm-label">Author</span><span class="bm-value">Ezekiel, son of Buzi (Priest and Prophet)</span></div>
@@ -20,8 +20,8 @@ Object.assign(CONTENT, {
       <p>More than any other prophet, Ezekiel emphasizes <strong>the glory of God (Kābôd)</strong>. God's glory appears in the opening vision, departs from the Temple because of Judah's sin (chapters 8–11), and <em>returns</em> to the future Temple in chapter 43 — forming the theological spine of the entire book. The repeated phrase <strong>"Then they shall know that I am the LORD"</strong> appears over 60 times.</p>
       <p>The book divides into three great movements: <strong>Judgment on Judah (1–24) · Judgment on the Nations (25–32) · Hope and Restoration (33–48)</strong>. It ends with the most hope-filled declaration in all the prophets: <em>"The name of the city shall be: THE LORD IS THERE."</em> (48:35)</p>
     </div>
-    <div style="background:var(--cloud);border-radius:10px;padding:1.5rem;border-left:4px solid var(--azure);">
-      <strong style="display:block;margin-bottom:0.75rem;color:var(--azure);font-family:'Merriweather',serif;">Historical Timeline</strong>
+    <div style="background:var(--cream-bg);border-radius:10px;padding:1.5rem;border-left:4px solid var(--indigo);">
+      <strong style="display:block;margin-bottom:0.75rem;color:var(--indigo);font-family:'Merriweather',serif;">Historical Timeline</strong>
       <ul class="book-timeline">
         <li><strong>722 BC</strong> — Assyria destroys the Northern Kingdom (Israel)</li>
         <li><strong>627 BC</strong> — Jeremiah begins his prophetic ministry in Jerusalem</li>

@@ -18,7 +18,7 @@ Object.assign(CONTENT, {
 <!-- INTRODUCTION + HISTORICAL FLOW -->
 <div class="bk-section">
   <div class="bk-section-header"><h3>Introduction</h3></div>
-  <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: start;">
+  <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 2rem; align-items: start;">
     <div>
       <p>The Book of Ecclesiastes is one of the great wisdom books of the Old Testament — and one of Scripture's most daring books. Where Proverbs gives wisdom principles for living well, Ecclesiastes asks whether any of it ultimately matters. It is the most philosophically honest book in the Bible.</p>
       <p>The Hebrew title <em>Qoheleth</em> (from <em>qahal</em> — to gather or assemble) means "the Teacher" or "the Preacher" — one who gathers people together to address them with wisdom. The Greek translation gave us <em>Ekklesiastes</em>, from which we derive the English title. The speaker describes himself as "son of David, king in Jerusalem" — a description that fits Solomon's profile precisely: extraordinary wisdom, unrivalled wealth, massive building projects, and access to every pleasure life could offer.</p>
@@ -32,8 +32,8 @@ Object.assign(CONTENT, {
       </ul>
       <p>The book is not pessimism — it is realism that points beyond itself. Every dead end the Preacher runs into is an arrow pointing toward God. The very <em>eternity</em> God placed in the human heart (3:11) is the evidence that we were made for more than what "under the sun" can provide.</p>
     </div>
-    <div style="background: linear-gradient(135deg, #f0f8ff, #e8f4ff); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
-      <h4 style="color: var(--azure); font-family: var(--font-heading); font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: 0.03em; border-bottom: 2px solid var(--azure); padding-bottom: 0.5rem;">📅 Historical Context Timeline</h4>
+    <div style="background: var(--cream-bg); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
+      <h4 style="color: var(--indigo); font-family: 'Merriweather', serif; font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: 0.03em; border-bottom: 2px solid var(--indigo); padding-bottom: 0.5rem;">📅 Historical Context Timeline</h4>
       <ul class="book-timeline" style="margin: 0;">
         <li><strong>~1000 BC</strong> — David becomes king; establishes Jerusalem as Israel's capital and spiritual center</li>
         <li><strong>~970 BC</strong> — Solomon anointed king; at Gibeon he asks God for wisdom rather than wealth or power <em>(1 Kgs 3)</em></li>

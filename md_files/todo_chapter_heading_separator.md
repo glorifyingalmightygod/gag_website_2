@@ -1,5 +1,7 @@
 # TODO — Chapter Heading / Content Separator Missing
 
+✅ **Done 2026-12-21** — fixed for every book page in `styles.css` (`.bk-chapter-item > strong/span/em`): number, title and summary now sit on separate lines.
+
 _Logged: 2026-07-04_
 
 ## Issue

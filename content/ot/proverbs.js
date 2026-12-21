@@ -18,7 +18,7 @@ Object.assign(CONTENT, {
 <!-- INTRODUCTION + HISTORICAL FLOW -->
 <div class="bk-section">
   <div class="bk-section-header"><h3>Introduction</h3></div>
-  <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: start;">
+  <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 2rem; align-items: start;">
     <div>
       <p>The Book of Proverbs is one of the major wisdom books of the Old Testament. Its Hebrew title <em>Mishlei</em> (from <em>mashal</em>) means "wise sayings, parables, or comparisons." It provides God-breathed practical instruction for righteous living across every area of daily life — relationships, speech, work, family, finances, leadership, and the fear of the Lord.</p>
       <p>Unlike prophecy or history, Proverbs speaks in <strong>principles</strong> — general truths about how life works under God's moral order. They are not unconditional promises but observations about the patterns God has built into creation. A proverb is true as a <em>tendency</em>, not as a guarantee in every specific case.</p>
@@ -34,8 +34,8 @@ Object.assign(CONTENT, {
       <p>The book's central thesis appears in both the opening (1:7) and the middle (9:10): <em>"The fear of the Lord is the beginning of wisdom."</em> Everything else in the book flows from this foundation.</p>
       <p><strong>Hebrew insight:</strong> The word <em>hokmah</em> (wisdom) does not mean abstract philosophy — it means <em>skilled, godly living</em>. Wisdom is knowing how to live well before God and people. The opposite is the "fool" (<em>kesil</em>) — not an unintelligent person, but one who arrogantly ignores God and suffers the consequences.</p>
     </div>
-    <div style="background: linear-gradient(135deg, #f0f8ff, #e8f4ff); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
-      <h4 style="color: var(--azure); font-family: var(--font-heading); font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: 0.03em; border-bottom: 2px solid var(--azure); padding-bottom: 0.5rem;">📅 Historical Composition Timeline</h4>
+    <div style="background: var(--cream-bg); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
+      <h4 style="color: var(--indigo); font-family: 'Merriweather', serif; font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: 0.03em; border-bottom: 2px solid var(--indigo); padding-bottom: 0.5rem;">📅 Historical Composition Timeline</h4>
       <ul class="book-timeline" style="margin: 0;">
         <li><strong>~970 BC</strong> — Solomon becomes king; asks God for wisdom rather than riches or power <em>(1 Kgs 3:5–14)</em></li>
         <li><strong>~970 BC</strong> — God grants Solomon wisdom beyond any before or after him; he speaks 3,000 proverbs and 1,005 songs <em>(1 Kgs 4:29–34)</em></li>

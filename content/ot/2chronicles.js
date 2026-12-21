@@ -21,7 +21,7 @@ Object.assign(CONTENT, {
   <!-- Introduction + Chronological Flow side-by-side -->
   <div class="bk-section">
     <div class="bk-section-header"><h3>&#128218; Introduction</h3></div>
-    <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: start;">
+    <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 2rem; align-items: start;">
 
       <!-- LEFT: Introduction text -->
       <div>
@@ -52,8 +52,8 @@ Object.assign(CONTENT, {
       </div>
 
       <!-- RIGHT: Chronological Historical Flow -->
-      <div style="background: linear-gradient(135deg, #f0f8ff, #e8f4ff); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
-        <h4 style="color: var(--azure); font-family: Merriweather, serif; font-size: 0.95rem; margin: 0 0 1rem 0; border-bottom: 2px solid var(--azure); padding-bottom: 0.5rem;">&#128336; Chronological Historical Flow</h4>
+      <div style="background: var(--cream-bg); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
+        <h4 style="color: var(--indigo); font-family: Merriweather, serif; font-size: 0.95rem; margin: 0 0 1rem 0; border-bottom: 2px solid var(--indigo); padding-bottom: 0.5rem;">&#128336; Chronological Historical Flow</h4>
         <ul class="book-timeline" style="margin: 0;">
           <li><strong>c. 970 BC</strong> — Solomon becomes king; worships at Gibeon; receives wisdom <em>(2 Chr 1)</em></li>
           <li><strong>c. 966 BC</strong> — Temple construction begins in Jerusalem <em>(2 Chr 3)</em></li>

@@ -8,7 +8,7 @@ Object.assign(CONTENT, {
 <!-- ── INTRODUCTION ── -->
 <div class="bk-section">
   <div class="bk-section-header"><h3>📖 Introduction</h3></div>
-  <div class="bk-section-body" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;align-items:start;">
+  <div class="bk-section-body" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:2rem;align-items:start;">
     <div>
       <div class="book-meta-bar">
         <div class="bm-item"><span class="bm-label">Author</span><span class="bm-value">Jeremiah (son of Hilkiah), assisted by Baruch</span></div>
@@ -20,8 +20,8 @@ Object.assign(CONTENT, {
       <p>Jeremiah is much more than a book of judgment. It is a book of God's steadfast love, covenant faithfulness, righteous discipline, and future hope. In the midst of announcing Jerusalem's destruction, Jeremiah delivers one of Scripture's greatest promises — the prophecy of the <strong>New Covenant</strong> (Jeremiah 31:31–34), which is fulfilled in Jesus Christ.</p>
       <p>The central message: <em>Judgment is certain because of persistent sin, but God's covenant love provides hope and restoration for those who repent.</em></p>
     </div>
-    <div style="background:var(--cloud);border-radius:10px;padding:1.5rem;border-left:4px solid var(--azure);">
-      <strong style="display:block;margin-bottom:0.75rem;color:var(--azure);font-family:'Merriweather',serif;">Historical Timeline</strong>
+    <div style="background:var(--cream-bg);border-radius:10px;padding:1.5rem;border-left:4px solid var(--indigo);">
+      <strong style="display:block;margin-bottom:0.75rem;color:var(--indigo);font-family:'Merriweather',serif;">Historical Timeline</strong>
       <ul class="book-timeline">
         <li><strong>627 BC</strong> — Jeremiah called during King Josiah's 13th year</li>
         <li><strong>622 BC</strong> — Josiah's religious reforms</li>

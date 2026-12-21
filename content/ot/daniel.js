@@ -8,7 +8,7 @@ Object.assign(CONTENT, {
 <div class="bk-section">
   <div class="bk-section-header"><h3>📖 Introduction</h3></div>
   <div class="bk-section-body">
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;align-items:start;">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:2rem;align-items:start;">
       <div>
         <div class="book-meta-bar">
           <div class="bm-item"><span class="bm-label">Author</span><span class="bm-value">Daniel</span></div>
@@ -22,7 +22,7 @@ Object.assign(CONTENT, {
         <p>The name <strong>Daniel (דָּנִיֵּאל)</strong> means <em>"God is my Judge,"</em> perfectly reflecting the book's message: while earthly kingdoms appear powerful, ultimate justice belongs to God alone.</p>
       </div>
       <div>
-        <strong style="display:block;margin-bottom:0.75rem;color:var(--azure);">Historical Timeline</strong>
+        <strong style="display:block;margin-bottom:0.75rem;color:var(--indigo);">Historical Timeline</strong>
         <ul class="book-timeline">
           <li><strong>931 BC</strong> — Kingdom divides after Solomon's death; Israel and Judah separated</li>
           <li><strong>722 BC</strong> — Northern Kingdom (Israel) falls to Assyria</li>
@@ -77,7 +77,7 @@ Object.assign(CONTENT, {
         <tr><td><strong>Azariah</strong></td><td>The LORD has helped</td><td>Abednego</td><td>"Servant of Nego (Nabu)"</td></tr>
       </tbody>
     </table>
-    <p style="margin-top:1rem;padding:1rem;background:var(--cloud);border-left:4px solid var(--azure);border-radius:6px;"><strong>Spiritual Insight:</strong> Although their names were changed, <em>their hearts remained devoted to the LORD</em>. This reminds believers that cultural pressure cannot change a faithful identity rooted in God.</p>
+    <p style="margin-top:1rem;padding:1rem;background:var(--cream-bg);border-left:4px solid var(--indigo);border-radius:6px;"><strong>Spiritual Insight:</strong> Although their names were changed, <em>their hearts remained devoted to the LORD</em>. This reminds believers that cultural pressure cannot change a faithful identity rooted in God.</p>
   </div>
 </div>
 

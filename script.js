@@ -382,6 +382,15 @@ function buildTopNav() {
   const wrap = document.getElementById('top-nav-links');
   if (!wrap) return;
 
+  // Home: first item in the bar
+  const homeBtn = document.createElement('button');
+  homeBtn.type = 'button';
+  homeBtn.className = 'tn-btn';
+  homeBtn.setAttribute('data-nav-id', 'home');
+  homeBtn.textContent = 'Home';
+  homeBtn.addEventListener('click', () => loadContent('home'));
+  wrap.appendChild(homeBtn);
+
   NAV_STRUCTURE.forEach(section => {
     const isSimple = section.subsections.length === 1 && section.subsections[0].items.length === 1;
     const navLabel = NAV_SHORT_LABELS[section.id] || section.label;

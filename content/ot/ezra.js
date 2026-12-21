@@ -18,7 +18,7 @@ Object.assign(CONTENT, {
 <!-- INTRODUCTION + CHRONOLOGICAL FLOW -->
 <div class="bk-section">
   <div class="bk-section-header"><h3>Introduction</h3></div>
-  <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: start;">
+  <div class="bk-section-body" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 2rem; align-items: start;">
     <div>
       <p>The Book of Ezra is the fifteenth book of the Bible and belongs to the Historical Books of the Old Testament. It records the return of the Jewish exiles from Babylon and the rebuilding of the Temple in Jerusalem.</p>
       <p>To understand Ezra, believers must connect it with earlier history: Israel fell into idolatry and disobedience; prophets like Jeremiah warned of judgment; Babylon conquered Jerusalem in 586 BC, destroyed Solomon's Temple, and carried the people into exile for 70 years. After those seventy years, God stirred the heart of King Cyrus of Persia to allow the Jews to return home.</p>
@@ -39,8 +39,8 @@ Object.assign(CONTENT, {
       <p><strong>Ezra the man</strong> was a priest, a skilled scribe, a teacher of God's Law, and a spiritual reformer devoted to prayer and holiness. His name means <em>"Help"</em> or <em>"The LORD Helps."</em></p>
       <p>Jewish tradition strongly supports Ezra's authorship. The book includes first-person sections (chapters 7–10), detailed priestly records, and eyewitness narration. Ezra-Nehemiah may originally have formed one book, with Ezra incorporating official Persian documents.</p>
     </div>
-    <div style="background: linear-gradient(135deg, #f0f8ff, #e8f4ff); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
-      <h4 style="color: var(--azure); font-family: var(--font-heading); font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: 0.03em; border-bottom: 2px solid var(--azure); padding-bottom: 0.5rem;">📅 Chronological Historical Flow</h4>
+    <div style="background: var(--cream-bg); border: 1px solid #b8d8f0; border-radius: 10px; padding: 1.25rem 1.5rem;">
+      <h4 style="color: var(--indigo); font-family: 'Merriweather', serif; font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: 0.03em; border-bottom: 2px solid var(--indigo); padding-bottom: 0.5rem;">📅 Chronological Historical Flow</h4>
       <ul class="book-timeline" style="margin: 0;">
         <li><strong>586 BC</strong> — Jerusalem destroyed; Temple burned; Jews exiled to Babylon <em>(2 Kgs 25)</em></li>
         <li><strong>539 BC</strong> — Cyrus the Great conquers Babylon; Persian Empire rises <em>(Isa 44:28)</em></li>
