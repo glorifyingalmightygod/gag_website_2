@@ -1,5 +1,5 @@
 # GAG Website — Full Progress Report
-_Last updated: 2026-12-19_
+_Last updated: 2026-12-21_
 
 ---
 
@@ -55,19 +55,9 @@ All 10 doctrines are written and live — medium-depth bullet point format:
 
 ## 🔶 PARTIALLY DONE
 
-### New Testament Survey — 18 of 27 Full Survey Pages
+### New Testament Survey — 27 of 27 Full Survey Pages ✅
 
-**Done (2026-12-19):** Matthew, Ephesians, Philippians, Colossians, 1–2 Thessalonians, 1–2 Timothy, Titus, Philemon, Hebrews, James, 1–2 Peter, 1–3 John, Jude (`content/nt/*.js`). The other 9 books still have **short 2–3 sentence placeholders** in `content/new-testament.js`. Build plan and tracker: `md_files/nt_book_progress.md`.
-
-| Group | Books | Status |
-|-------|-------|--------|
-| Gospels (4) | Matthew, Mark, Luke, John | 🔶 Short placeholder |
-| Acts (1) | Acts of the Apostles | 🔶 Short placeholder |
-| Pauline Epistles (13) | Romans, 1–2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1–2 Thessalonians, 1–2 Timothy, Titus, Philemon | 🔶 Short placeholder |
-| General Epistles (8) | Hebrews, James, 1–2 Peter, 1–3 John, Jude | 🔶 Short placeholder |
-| Prophecy (1) | Revelation | 🔶 Short placeholder |
-
-**To upgrade:** Build full survey pages (like OT books) one by one. Source text files for NT books would need to be written or uploaded first.
+All 27 books have full survey pages in `content/nt/*.js` (completed 2026-12-21). Written from standard scholarship; Bible quotations still need checking against a printed ESV. Tracker: `md_files/nt_book_progress.md`.
 
 ---
 
@@ -98,7 +88,7 @@ All 10 doctrines are written and live — medium-depth bullet point format:
 | Section | Complete | Remaining | % Done |
 |---------|----------|-----------|--------|
 | OT Books (full surveys) | 39 | 0 | 100% |
-| NT Books (full surveys) | 18 | 9 | 67% |
+| NT Books (full surveys) | 27 | 0 | 100% |
 | Bible Doctrines | 10 / 10 | — | 100% |
 | Theology Videos (real links) | 0 | 10 video IDs needed | Layout done |
 | Audio Podcast episodes | 1 | As many as needed | Growing |
@@ -111,7 +101,7 @@ All 10 doctrines are written and live — medium-depth bullet point format:
 
 ## 🚀 Recommended Next Steps (Priority Order)
 
-1. **NT Survey pages** → build full survey pages for the Gospels and key NT books (Matthew, John, Romans, Revelation would be highest impact) — the OT survey is now a complete template to follow
+1. **Review the NT survey pages** → check Bible quotations against a printed ESV
 2. **Update Theology Videos** → replace the placeholder YouTube link with the real video ID for each of the 10 doctrine videos
 3. **Add more Audio Podcast episodes** → drop `.wav`/`.mp3` files in `audio/` folder, add episode cards in `content/pages.js`
 4. **Bible Maps** → add map images or embed resources

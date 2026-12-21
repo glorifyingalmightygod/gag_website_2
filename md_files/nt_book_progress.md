@@ -14,13 +14,13 @@ Source text: none provided so far — pages are written from standard scholarshi
 | Phase | Books | Size | Sessions | Notes |
 |-------|-------|------|----------|-------|
 | ✅ **1. Tiny letters** | Philemon, 2 John, 3 John, Jude | 1 chapter each | 1 | Short pages; passage-by-passage summary instead of chapter grid |
-| **2. Gospels** | ~~Matthew~~, Mark, Luke, John | 16–28 ch | 3 | Chapter grids split in 2–3 groups (Matthew pattern). Luke/John are large like Matthew |
-| **3. Acts** | Acts | 28 ch | 1 | Group by Jerusalem → Judea/Samaria → ends of the earth (1:8) |
-| **4. Paul's major letters** | Romans, 1 Corinthians, 2 Corinthians, Galatians | 6–16 ch | 2 | 2 books per session |
+| ✅ **2. Gospels** | ~~Matthew~~, Mark, Luke, John | 16–28 ch | 3 | Chapter grids split in 2–3 groups (Matthew pattern). Luke/John are large like Matthew |
+| ✅ **3. Acts** | Acts | 28 ch | 1 | Group by Jerusalem → Judea/Samaria → ends of the earth (1:8) |
+| ✅ **4. Paul's major letters** | Romans, 1 Corinthians, 2 Corinthians, Galatians | 6–16 ch | 2 | 2 books per session |
 | ✅ **5. Prison letters** | Ephesians, Philippians, Colossians | 4–6 ch | 1 | Philemon already done in Phase 1 |
 | ✅ **6. Thessalonians + Pastorals** | 1–2 Thessalonians, 1–2 Timothy, Titus | 3–6 ch | 1–2 | Short letters, batch together |
 | ✅ **7. General letters** | Hebrews, James, 1 Peter, 2 Peter, 1 John | 3–13 ch | 2 | Hebrews is the biggest (many OT connections) |
-| **8. Prophecy** | Revelation | 22 ch | 1 | Chapter groups by the seven churches / seals / trumpets / bowls / new creation |
+| ✅ **8. Prophecy** | Revelation | 22 ch | 1 | Chapter groups by the seven churches / seals / trumpets / bowls / new creation |
 
 **Agent workflow (worked well 2026-12-19):** 1 background agent per 2 books, each told to read `content/nt/philemon.js` as template and write only its own files; I wire index.html + new-testament.js myself. Then: static checks script, grep superlatives / leaked brief wording ("it is wise to say…" slipped into 1 Thess once), overflow sweep, 1 screenshot.
 
@@ -41,19 +41,19 @@ Book-specific extra sections are welcome where they help (e.g. Matthew's "Five G
 
 ---
 
-## ✅ Progress — 18 of 27
+## ✅ Progress — 27 of 27 (complete)
 
 | # | Book | File | Status |
 |---|------|------|--------|
 | 1 | Matthew | `content/nt/matthew.js` | ✅ Done (2026-12-19) — five discourses section, 3 chapter groups |
-| 2 | Mark | — | ⏳ |
-| 3 | Luke | — | ⏳ |
-| 4 | John | — | ⏳ |
-| 5 | Acts | — | ⏳ |
-| 6 | Romans | — | ⏳ |
-| 7 | 1 Corinthians | — | ⏳ |
-| 8 | 2 Corinthians | — | ⏳ |
-| 9 | Galatians | — | ⏳ |
+| 2 | Mark | `content/nt/mark.js` | ✅ Done (2026-12-21) |
+| 3 | Luke | `content/nt/luke.js` | ✅ Done (2026-12-21) |
+| 4 | John | `content/nt/john.js` | ✅ Done (2026-12-21) |
+| 5 | Acts | `content/nt/acts.js` | ✅ Done (2026-12-21) |
+| 6 | Romans | `content/nt/romans.js` | ✅ Done (2026-12-21) |
+| 7 | 1 Corinthians | `content/nt/1corinthians.js` | ✅ Done (2026-12-21) |
+| 8 | 2 Corinthians | `content/nt/2corinthians.js` | ✅ Done (2026-12-21) |
+| 9 | Galatians | `content/nt/galatians.js` | ✅ Done (2026-12-21) |
 | 10 | Ephesians | `content/nt/ephesians.js` | ✅ Done (2026-12-19) |
 | 11 | Philippians | `content/nt/philippians.js` | ✅ Done (2026-12-19) |
 | 12 | Colossians | `content/nt/colossians.js` | ✅ Done (2026-12-19) |
@@ -71,4 +71,4 @@ Book-specific extra sections are welcome where they help (e.g. Matthew's "Five G
 | 24 | 2 John | `content/nt/2john.js` | ✅ Done (2026-12-19) |
 | 25 | 3 John | `content/nt/3john.js` | ✅ Done (2026-12-19) |
 | 26 | Jude | `content/nt/jude.js` | ✅ Done (2026-12-19) |
-| 27 | Revelation | — | ⏳ |
+| 27 | Revelation | `content/nt/revelation.js` | ✅ Done (2026-12-21) |

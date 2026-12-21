@@ -322,7 +322,7 @@ Object.assign(CONTENT, {
         <tr><td><strong>James</strong></td><td>c. AD 45–50</td><td>Possibly the earliest New Testament letter; like 1 Thessalonians, it encourages patience until "the coming of the Lord" (James 5:7–8)</td></tr>
         <tr><td><strong>Galatians</strong></td><td>c. AD 48–55 (date debated)</td><td>Possibly Paul's earliest letter, written before or after the Thessalonian letters depending on the view taken</td></tr>
         <tr><td><strong>2 Thessalonians</strong></td><td>c. AD 51</td><td>A follow-up letter written a few months later to the same church</td></tr>
-        <tr><td><strong>1 Corinthians</strong></td><td>c. AD 54–55</td><td>Written to the church Paul was founding when he wrote 1 Thessalonians; expands on the resurrection (chapter 15)</td></tr>
+        <tr><td><strong>1 Corinthians</strong></td><td>c. AD 53–55</td><td>Written to the church Paul was founding when he wrote 1 Thessalonians; expands on the resurrection (chapter 15)</td></tr>
         <tr><td><strong>Acts</strong></td><td>c. AD 62</td><td>Records the founding of the Thessalonian church (17:1–10) and Paul's stay in Corinth (18:1–18)</td></tr>
       </tbody>
     </table>

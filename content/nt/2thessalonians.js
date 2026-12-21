@@ -311,7 +311,7 @@ Object.assign(CONTENT, {
         <tr><td><strong>1 Thessalonians</strong></td><td>c. AD 50–51</td><td>The earlier letter to the same church; 2 Thessalonians builds on its teaching about the Lord's coming and idleness</td></tr>
         <tr><td><strong>James</strong></td><td>c. AD 45–50</td><td>Also encourages suffering believers to be patient "until the coming of the Lord" (James 5:7)</td></tr>
         <tr><td><strong>Galatians</strong></td><td>c. AD 48–55 (date debated)</td><td>One of Paul's earliest letters; also urges believers not to grow weary in doing good (Galatians 6:9)</td></tr>
-        <tr><td><strong>1 Corinthians</strong></td><td>c. AD 54–55</td><td>Paul's teaching on the resurrection and the last trumpet (15:51–52)</td></tr>
+        <tr><td><strong>1 Corinthians</strong></td><td>c. AD 53–55</td><td>Paul's teaching on the resurrection and the last trumpet (15:51–52)</td></tr>
         <tr><td><strong>Acts</strong></td><td>c. AD 62</td><td>Describes the founding of the church and Paul's time in Corinth (17:1–18:18)</td></tr>
       </tbody>
     </table>
