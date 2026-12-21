@@ -13,6 +13,30 @@ Object.assign(CONTENT, {
 
       <h3 class="map-group-title">Old Testament to the Maccabees</h3>
       <div class="map-grid">
+        <article class="map-card map-wide">
+          <a class="map-thumb" href="images/maps/abraham.svg" target="_blank" rel="noopener" aria-label="Open full-size map: Abraham’s Journey">
+            <img src="images/maps/abraham.svg" width="1600" height="1000" loading="lazy" alt="Map: Abraham’s Journey, Genesis 11:31 – 13:18" />
+            <span class="map-open">Open full map</span>
+          </a>
+          <div class="map-info">
+            <h4>Abraham’s Journey</h4>
+            <p class="map-date">Genesis 11:31 – 13:18</p>
+            <p>From Ur to Haran, then through Canaan to Egypt and back. On his return, Abraham came to Bethel before settling at Hebron.</p>
+            <div class="map-books"><span>Read:</span><button type="button" onclick="loadContent('genesis','','','Genesis')">Genesis</button></div>
+          </div>
+        </article>
+        <article class="map-card map-wide">
+          <a class="map-thumb" href="images/maps/exodus.svg" target="_blank" rel="noopener" aria-label="Open full-size map: The Exodus">
+            <img src="images/maps/exodus.svg" width="1600" height="1000" loading="lazy" alt="Map: The Exodus, Exodus 12 – Deuteronomy 34" />
+            <span class="map-open">Open full map</span>
+          </a>
+          <div class="map-info">
+            <h4>The Exodus</h4>
+            <p class="map-date">Exodus 12 – Deuteronomy 34</p>
+            <p>The traditional route from Egypt to Mount Sinai and on to Mount Nebo. Many of the sites are uncertain, and other routes have been proposed.</p>
+            <div class="map-books"><span>Read:</span><button type="button" onclick="loadContent('exodus','','','Exodus')">Exodus</button><button type="button" onclick="loadContent('numbers','','','Numbers')">Numbers</button><button type="button" onclick="loadContent('deuteronomy','','','Deuteronomy')">Deuteronomy</button></div>
+          </div>
+        </article>
         <article class="map-card">
           <a class="map-thumb" href="images/maps/canaan.jpg" target="_blank" rel="noopener" aria-label="Open full-size map: Canaan Before Israel">
             <img src="images/maps/canaan-small.jpg" width="560" height="951" loading="lazy" alt="Map: Canaan Before Israel, c. 1500–1250 BC" />
@@ -189,7 +213,7 @@ Object.assign(CONTENT, {
       </div>
 
       <div class="map-note">
-        <p><strong>About these maps:</strong> They come from the <em>Atlas of the Historical Geography of the Holy Land</em> (1915), edited by George Adam Smith and drawn by John George Bartholomew. They are in the public domain, with scans from Wikimedia Commons.</p>
+        <p><strong>About these maps:</strong> The maps of Abraham’s journey and the Exodus were drawn for this website, using public domain outlines from Natural Earth that show modern coastlines and rivers. The other 13 come from the <em>Atlas of the Historical Geography of the Holy Land</em> (1915), edited by George Adam Smith and drawn by John George Bartholomew. Those 13 are in the public domain, with scans from Wikimedia Commons.</p>
         <p>Because the atlas is over a century old, some dates, borders and place locations may differ from more recent studies. Treat them as a helpful guide, not an exact record.</p>
       </div>`
   },
